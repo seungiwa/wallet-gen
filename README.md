@@ -57,7 +57,7 @@ ping [IP address]
 
 **Proof**
 
-```ipconfig /all on DC showing static IP 192.168.1.10***```
+**ipconfig /all on DC showing static IP 192.168.1.10**
 
 ![ipconfig /all on DC showing static IP 192.168.1.10 and gateway 192.168.1.1 (pfSense)](screenshots/day1_01_dc_ipconfig.png)
 
